@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback System</title>
+  <link rel="stylesheet" href="css/feedback.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>User Feedback</h1>
+    <div id="feedback-form">
+      <input id="name" placeholder="Your Name" />
+      <textarea id="message" placeholder="Your Feedback"></textarea>
+      <div id="stars">
+        <span data-value="1">★</span>
+        <span data-value="2">★</span>
+        <span data-value="3">★</span>
+        <span data-value="4">★</span>
+        <span data-value="5">★</span>
+      </div>
+      <button id="submitBtn">Submit</button>
+    </div>
+
+    <hr />
+
+    <div id="feedback-list"></div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

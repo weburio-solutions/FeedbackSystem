@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f7;
+  padding: 40px;
+}
+
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+#stars span {
+  font-size: 28px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+#stars span.selected {
+  color: gold;
+}
+
+.feedback-item {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
